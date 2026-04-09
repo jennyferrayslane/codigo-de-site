@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Título da página -->
+<h1>Exemplo Vitrine virtual</h1>
+
+<!-- Parágrafo que vamos alterar -->
+<p id="texto">Este é o texto original.</p>
+
+<!-- Botão que o usuário vai clicar -->
+<button id="botao">Clique aqui para mudar o texto</button>
+
+<script>
+  // Captura o parágrafo pelo ID (#texto)
+  const paragrafo = document.querySelector("#texto");
+
+  // Captura o botão pelo ID (#botao)
+  const botao = document.querySelector("#botao");
+
+  // Adiciona um "ouvinte" de evento no botão
+  // Ele fica esperando o usuário clicar
+  botao.addEventListener("click", function() {
+
+    // Quando clicar, altera o texto do parágrafo
+    paragrafo.textContent = "Bem vindos a nossa mais nova loja de roupas e acessórios";
+    
+
+  });
+</script>
+
+</body>
+</html>
